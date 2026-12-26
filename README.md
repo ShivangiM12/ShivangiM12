@@ -1,7 +1,48 @@
+# Hi there, I'm Shivangi Mishra 👋
 
+**Senior Data Engineer @ EXL Service** | PySpark • Apache Spark • AWS • Big Data ETL • GenAI & RAG
 
-- 👋 Hi, I’m Shivangi Mishra.
-- 👀 I’m interested in data analysis, utilizing tools like SQL, Python, Excel, and Power BI to extract insights from data.
-- 🌱 I’m currently learning advanced techniques in data analysis and machine learning to enhance my skills in this field.
-- 💞️ I’m looking to collaborate on data analysis projects that involve SQL, Python, Hadoop,HDFS,Hive,Sqoop,Scala,AWS and advanced AI technologies such as GPT, OpenAI, and Vertex AI.
-- 📫 How to reach me: https://www.linkedin.com/in/shivangi-mishra-06a561152/
+Data Engineer with **4+ years of experience** building and optimizing production batch ETL pipelines across Apache Spark, PySpark, Hadoop, Hive, and AWS. Focused on performance tuning (**40% faster processing**), automated data quality (**25% fewer pipeline errors**), and healthcare GenAI/RAG document automation.
+
+---
+
+### 🌐 Portfolio & Connect
+
+- **Live Portfolio:** [shivangim12.github.io](https://shivangim12.github.io)
+- **LinkedIn:** [linkedin.com/in/ShivangiM15](https://linkedin.com/in/ShivangiM15)
+- **Email:** shivangi96mishraspn@gmail.com
+- **Phone:** `+91 73981 *****` *(Available on request)*
+- **Location:** Noida, India
+
+---
+
+### 🚀 Featured Project
+
+#### **ContractXpert.AI** *(Healthcare Provider Contract Automation — GenAI POC)*
+- Built an interactive **Streamlit UI** with side-by-side PDF preview, editable review tables, and session state handling.
+- Benchmarked PDF parsers (`PyPDF2`, `PyMuPDF`, `Camelot`, `pdfplumber`) and integrated **LlamaParse** for accurate table & footnote extraction into clean Markdown.
+- Implemented document chunking, embeddings, and **FAISS Vector DB** with **LangChain** for grounded **RAG** and contract Q&A.
+
+---
+
+### 🛠️ Tech Stack
+
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Big Data & Distributed** | Apache Spark, PySpark, Apache Hive, Apache Sqoop, Hadoop, HDFS, MapReduce |
+| **Cloud (AWS)** | Amazon S3, AWS Glue, AWS Athena, AWS Lambda |
+| **Languages & Databases** | Python, SQL, HiveQL, Scala, MySQL |
+| **GenAI & NLP** | RAG, LangChain, FAISS, LlamaParse, OpenAI API, Prompt Engineering, Streamlit |
+| **Engineering Practices** | Batch ETL, Data Quality Frameworks, Partition Pruning, Bucketing, Broadcast Joins, Spark Tuning |
+
+---
+
+### 📌 Key Repositories
+
+- **[ShivangiM12.github.io](https://github.com/ShivangiM12/ShivangiM12.github.io)** — Executive Data Engineer Portfolio & Resume Site
+- **[RAD_CaseStudies](https://github.com/ShivangiM12/RAD_CaseStudies)** — Road Accident Data Analysis in SQL
+- **[RAD_Insights_PowerBi](https://github.com/ShivangiM12/RAD_Insights_PowerBi)** — Power BI Dashboard & DAX Analytics
+- **[Ticketing_system](https://github.com/ShivangiM12/Ticketing_system)** — SQL Ticket Management Schema & Queries
+- **[SQL_library_mngment_](https://github.com/ShivangiM12/SQL_library_mngment_)** — Library Management System (T-SQL)
+- **[scalaPractice](https://github.com/ShivangiM12/scalaPractice)** — Scala Practice & Exercises
+- **[Scrapping_demo](https://github.com/ShivangiM12/Scrapping_demo)** — Web Scraping Demo using BeautifulSoup
