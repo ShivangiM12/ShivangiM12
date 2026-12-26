@@ -1,8 +1,8 @@
 # Hi there, I'm Shivangi Mishra 👋
 
-**Senior Data Engineer @ EXL Service** | PySpark • Apache Spark • AWS • Big Data ETL • GenAI & RAG
+**Senior Data Engineer @ EXL Service** | PySpark • Apache Spark • AWS • Batch ETL
 
-Data Engineer with **4+ years of experience** building and optimizing production batch ETL pipelines across Apache Spark, PySpark, Hadoop, Hive, and AWS. Focused on performance tuning (**40% faster processing**), automated data quality (**25% fewer pipeline errors**), and healthcare GenAI/RAG document automation.
+Data Engineer with **4+ years of experience** building and optimizing production batch ETL pipelines across Apache Spark, PySpark, Hadoop, Hive, and AWS. Focused on performance tuning (**40% faster processing**), automated data quality (**25% fewer pipeline errors**), and healthcare GenAI document automation.
 
 ---
 
