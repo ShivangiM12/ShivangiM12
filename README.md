@@ -39,9 +39,9 @@ Data Engineer with **4+ years of experience** building and optimizing production
 ### 📌 Key Repositories
 
 - **[ShivangiM12.github.io](https://github.com/ShivangiM12/ShivangiM12.github.io)** — Executive Data Engineer Portfolio & Resume Site
-- **[RAD_CaseStudies](https://github.com/ShivangiM12/RAD_CaseStudies)** — Road Accident Data Analysis in SQL
-- **[RAD_Insights_PowerBi](https://github.com/ShivangiM12/RAD_Insights_PowerBi)** — Power BI Dashboard & DAX Analytics
-- **[Ticketing_system](https://github.com/ShivangiM12/Ticketing_system)** — SQL Ticket Management Schema & Queries
-- **[SQL_library_mngment_](https://github.com/ShivangiM12/SQL_library_mngment_)** — Library Management System (T-SQL)
-- **[scalaPractice](https://github.com/ShivangiM12/scalaPractice)** — Scala Practice & Exercises
-- **[Scrapping_demo](https://github.com/ShivangiM12/Scrapping_demo)** — Web Scraping Demo using BeautifulSoup
+- **[road-accident-sql-analysis](https://github.com/ShivangiM12/road-accident-sql-analysis)** — Road Accident Data Analysis in SQL
+- **[road-accident-powerbi-dashboard](https://github.com/ShivangiM12/road-accident-powerbi-dashboard)** — Power BI Dashboard & DAX Analytics
+- **[sql-ticketing-system](https://github.com/ShivangiM12/sql-ticketing-system)** — SQL Ticket Management Schema & Queries
+- **[sql-library-management](https://github.com/ShivangiM12/sql-library-management)** — Library Management System (T-SQL)
+- **[scala-practice](https://github.com/ShivangiM12/scala-practice)** — Scala Practice & Exercises
+- **[web-scraping-beautifulsoup](https://github.com/ShivangiM12/web-scraping-beautifulsoup)** — Web Scraping Demo using BeautifulSoup
