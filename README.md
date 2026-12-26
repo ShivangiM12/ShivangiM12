@@ -11,7 +11,6 @@ Data Engineer with **4+ years of experience** building and optimizing production
 - **Live Portfolio:** [shivangim12.github.io](https://shivangim12.github.io)
 - **LinkedIn:** [linkedin.com/in/ShivangiM15](https://linkedin.com/in/ShivangiM15)
 - **Email:** shivangi96mishraspn@gmail.com
-- **Phone:** `+91 73981 *****` *(Available on request)*
 - **Location:** Noida, India
 
 ---
