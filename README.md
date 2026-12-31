@@ -1,6 +1,6 @@
 # Hi there, I'm Shivangi Mishra 👋
 
-**Senior Data Engineer @ EXL Service** | PySpark • Apache Spark • AWS • Batch ETL
+**Data Engineer @ EXL Service** | PySpark • Apache Spark • AWS • Batch ETL
 
 Data Engineer with **4+ years of experience** building and optimizing production batch ETL pipelines across Apache Spark, PySpark, Hadoop, Hive, and AWS. Focused on performance tuning (**40% faster processing**), automated data quality (**25% fewer pipeline errors**), and healthcare GenAI document automation.
 
@@ -10,7 +10,7 @@ Data Engineer with **4+ years of experience** building and optimizing production
 
 - **Live Portfolio:** [shivangim12.github.io](https://shivangim12.github.io)
 - **LinkedIn:** [linkedin.com/in/ShivangiM15](https://linkedin.com/in/ShivangiM15)
-- **Email:** shivangi96mishraspn@gmail.com
+- **Email:** mishrashivangi.official@gmail.com
 - **Location:** Noida, India
 
 ---
@@ -19,7 +19,7 @@ Data Engineer with **4+ years of experience** building and optimizing production
 
 #### **ContractXpert.AI** *(Healthcare Provider Contract Automation — GenAI POC)*
 - Built an interactive **Streamlit UI** with side-by-side PDF preview, editable review tables, and session state handling.
-- Benchmarked PDF parsers (`PyPDF2`, `PyMuPDF`, `Camelot`, `pdfplumber`) and integrated **LlamaParse** for accurate table & footnote extraction into clean Markdown.
+- Benchmarked PDF parsers (`PyPDF2`, `Camelot`, `pdfplumber`) and integrated **LlamaParse** for accurate table & footnote extraction into clean Markdown.
 - Implemented document chunking, embeddings, and **FAISS Vector DB** with **LangChain** for grounded **RAG** and contract Q&A.
 
 ---
